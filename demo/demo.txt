@@ -1,0 +1,41 @@
+Choose structure:
+1. words + numbers + special
+2. words + special + numbers
+3. numbers + words + special
+4. special + words + numbers
+Enter choice (1-4): 2       
+Enter words (comma-separated): panda
+Enter numbers (comma-separated): 2026
+Use all special characters? (y/n): y
+Apply word variations? (y/n): y
+Apply leetspeak? (y/n): y
+Max passwords to generate (e.g. 10000): 20
+Save to file? (y/n): n
+
+Total possible combinations: 192
+⚠️ Limiting output to prevent overload...
+
+Generating...
+
+p@nd@!2026  -> Medium
+p@nd@"2026  -> Medium
+p@nd@#2026  -> Medium
+p@nd@$2026  -> Medium
+p@nd@%2026  -> Medium
+p@nd@&2026  -> Medium
+p@nd@'2026  -> Medium
+p@nd@(2026  -> Medium
+p@nd@)2026  -> Medium
+p@nd@*2026  -> Medium
+p@nd@+2026  -> Medium
+p@nd@,2026  -> Medium
+p@nd@-2026  -> Medium
+p@nd@.2026  -> Medium
+p@nd@/2026  -> Medium
+p@nd@:2026  -> Medium
+p@nd@;2026  -> Medium
+p@nd@<2026  -> Medium
+p@nd@=2026  -> Medium
+p@nd@>2026  -> Medium
+
+Done. Generated 20 passwords.
