@@ -110,7 +110,7 @@ This tool is intended for:
 
 ## 👨‍💻 Author
 
-Your Name
+MERVIN JOSHUA
 
 ---
 
